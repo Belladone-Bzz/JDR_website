@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Fiche personnage - Campagne JDR</title>
+</head>
+
+<body>
+
+	<header>
+		<h1>Campagne JDR</h1>
+
+		<nav>
+			<a href="/">Accueil</a>
+			<a href="/journal">Journal</a>
+			<a href="/carte">Carte</a>
+		</nav>
+	</header>
+
+	<main>
+
+		<h1>Fiche de personnage</h1>
+
+		<!--IDENTITE-->
+		<section>
+			<h2>Identité</h2>
+
+			<form>
+				<fieldset>
+
+					<legend>Information du Chaton</legend>
+
+					<label for="nom_personnage">Chaton: </label>
+					<input	type="text"
+							id="nom_personnage"
+							name="nom_personnage">
+
+					<br>
+
+					<label for="joueuse">Joueuse: </label>
+					<input	type="text"
+							id="joueuse"
+							name="joueuse">
+
+					<br>
+
+					<label for="enfance">Enfance: </label>
+					<input	type="text"
+							id="enfance"
+							name="enfance">
+
+					<br>
+
+					<label for="caractere">Caractère: </label>
+					<input	type="text"
+							id="caractere"
+							name="caractere">
+
+					<br>
+
+					<label for="don">Don de naissance: </label>
+					<input	type="text"
+							id="don"
+							name="don">
+
+					<br>
+
+					<label for="niveau">Niveau: </label>
+					<input	type="number"
+							id="niveau"
+							name="niveau"
+							min="1">
+
+					<br>
+
+				</fieldset>
+			</form>
+		</section>
+
+		<!--PORTRAIT-->
+		<section>
+			<h2>Autoportrait</h2>
+
+			<label for="portrait">Portrait: </label>
+
+			<input	type="file"
+					id="portrait"
+					name="portrait"
+					accept="image/*">
+		</section>
+
+		<!--QUALITES-->
+		<section>
+			<h2>Qualités</h2>
+
+			<fieldset>
+				<legend>Qualités</legend>
+
+				<label for="costaud">Costaud: </label>
+				<input	type="number"
+						id="costaud"
+						name="costaud"
+						min="0">
+
+				<br>
+
+				<label for="malin">Malin: </label>
+				<input	type="number"
+						id="malin"
+						name="malin"
+						min="0">
+
+				<br>
+
+				<label for="mignon">Mignon: </label>
+				<input	type="number"
+						id="mignon"
+						name="mignon"
+						min="0">
+
+				<br>
+
+
+			</fieldset>
+		</section>
+
+
+	</main>
+
+</body>
+</html>
